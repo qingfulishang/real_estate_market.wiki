@@ -65,5 +65,5 @@
       KEY `ix_rem_rent_house_infos_rrhi_create_time` (`rrhi_create_time`),
       KEY `ix_rem_rent_house_infos_rrhi_update_time` (`rrhi_update_time`)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8`
-
-![My Unicorn](https://github.com/unicorn.png).
+### 爬取结果存放在MySQL数据库中
+![MySQL Result](https://github.com/qingfulishang/real_estate_market/blob/master/img/Screen%20Shot%202016-12-21%20at%2011.39.30%20AM.png).
